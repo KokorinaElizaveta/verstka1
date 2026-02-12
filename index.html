@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.15.8/dist/cdn.min.js"></script>
+     <title>Document</title>
+</head>
+<body>
+     <header>
+‎    <section class="bg-gray-100 px-6 py-1 flex justify-between text-sm">
+‎      <ul class="flex gap-x-3 text-gray-600 tracking-tighter">
+‎         <li><a href="" class="hover:underLine">About</a></li>
+‎         <li><a href="" class="hover:underLine">Contact</a></li>
+‎         <li><a href="" class="hover:underLine">Help</a></li>
+‎         <li><a href="" class="hover:underLine">FAQs</a></li>
+‎      </ul>
+‎      <div class="flex gap-x-2">
+‎           <div class="relative" x-data="{is_visible: false}">
+‎               <button x-on:click="is_visible = !is_visible" class="bg-white px-2 flex items-center gap-x-1">
+‎                   My Account
+‎                   <div class="h-1 w-1 border-r border-b rotate-45"></div>
+‎                </button>
+‎                <div x-show="is_visible" class="grid bg-white py-2 absolute border border-gray-100 w-24">
+‎                   <span class="cursor-pointer pl-4 hover:bg-gray-100">Sing in</span>
+‎                   <span class="cursor-pointer pl-4 hover:bg-gray-100">Sing up</span>
+‎                </div>
+‎             </div>
+‎
+‎
+‎<button class="bg-white px-4 py-4 flex items-center gap-x-1">
+‎    USD
+‎    <div class="h-1 w-1 border-r border-b rotate-45"></div>
+‎</button>
+‎<button class="bg-white px-2 flex items-center gap-x-1">
+‎    EN
+‎    <div class="h-1 w-1 border-r border-b rotate-45"></div>
+‎</button>
+‎</div>
+‎</section>
+‎
+‎<section class="px-8 py-3 flex justify-between items-center">
+‎  <div class="flex">
+‎     <span class="text-3xl font-bold text-yellow-400 bg-gray-700 px-2">MULTI</span>
+‎     <span class="text-3xl font-bold bg-yellow-400 text-gray-700 px-2">SHOP</span>
+          </div>
+     <div class="flex">
+          <input class="border border-gray-200 w-[30vw] px-4 placeholder:text-xs focus:outline-1 focus:outline-yellow-300 focus:border-0" type="text" placeholder="Search for products">
+          <button class="border-r border-t border-b border-gray-200 w-7 flex justify-center items-center">
+               <img class="w-4" src="images/lupa.svg" alt="">
+          </button>
+     </div>
+     <div class="grid">
+          <span class="text-xs text-gray-400">Customer Servise</span>
+          <span class="font-medium">+012 345 6789</span>
+     </div>
+     </section>
+
+     <section class="px-8 grid grid-cols-[1fr_3fr] bg-gray-700">
+          <div class="bg-yellow-300 flex justify-between px-4 py gap-x-2 items-center">
+               <div class="grid gap-y-0.5 py-1">
+                    <div class="w-4 h-0.5 bg-gray-700"></div>
+                    <div class="w-4 h-0.5 bg-gray-700"></div>
+                    <div class="w-4 h-0.5 bg-gray-700"></div>
+               </div>
+               <div class="w-full text-sm font-medium">Categories</div>
+               <div class="h-2 w-2 border-r-2 border-b-2 border-gray-700 rotate-45"></div>
+          </div>
+          <div class="grid grid-cols-[3fr_1fr] text-white items-center">
+               <div class="">
+                    <nav class="flex gap-x-4 px-4">
+                         <a href="" class="hover:text-yellow-300">Home</a>
+                         <a href=""  class="hover:text-yellow-300">Shop</a>
+                         <a href=""  class="hover:text-yellow-300">Shop Details</a>
+                         <div x-data="{
+                              is_visible: false
+                         }">
+                              <a x-on:mouseover="is_visible = true" href="" class="flex gap-x-1 items-center hover:text-yellow-300">
+                                 <span>Pages</span>
+                                 <div class="h-2 w-2 border-r-2 border-b-2 border-gray-100 hover:border-yellow-300 rotate-45"></div>  
+                              </a>
+                              <ul x-show="is_visible" x-on:click.outside="is_visible = false" class="absolute bg-yellow-300 py-2 nt-3.5 text-gray-700 text-2xs">
+                                   <li class="hover:bg-gray-100">
+                                        <a href="" class="px-2">Shoping Cart</a>
+                                   </li>
+                                   <li class="hover:bg-gray-100">
+                                        <a href="" class="px-2">Checkout</a>
+                                   </li>
+                              </ul>
+                         </div>
+                         <a href="" class="hover:text-yellow-300">Contact</a>
+                    </nav>
+               </div>
+               <ul class="flex justify-end gap-x-6 items-center">
+                    <li class="grid grid-cols-[20px_20px] grid-rows-[20px] gap-x-1">
+                         <img src="images/heart.svg" alt="" class="self-center">
+                         <div class="border border-gray-100 rounded-4xl flex justify-center items-center">0</div>
+                    </li>
+                    <li class="grid grid-cols-[20px_20px] grid-rows-[20px] gap-x-1">
+                          <img src="images/cart.svg" alt="" class="self-center">
+                         <div class="border border-gray-100 rounded-4xl flex justify-center items-center">0</div>
+                    </li>
+               </ul>
+          </div>
+     </section>
+     </header>
+
+     <main class="px-8 py-6 bg-gray-100">
+          <section>
+               <div x-data="{
+                    images: ['images/carousel-1.jpg', 'images/carousel-2.jpg', 'images/carousel-3.jpg', 'https://i.ytimg.com/vi/v0v3cp_tV8s/maxresdefault.jpg', 'https://cont.ws/uploads/pic/2025/10/alice_ai_1-750x556.jpg'],
+                    slide: 1,
+               }"
+                    class="relative gred w-full"
+               >
+                    <ul class="grid w-full grid-rows-[36vw]">
+                         <template x-for="(image, index) in images">
+                              <!-- <template x-if="index+1 == slide"> -->
+                                   <li x-show=" index+1 == slide" x-transition.duration.1500ms class="absolute w-full h-full">
+                                        <img x-bind:src="image" alt="" class="w-full h-full object-cover">
+                                   </li>
+                              <!-- </template> -->
+                         </template>
+                    </ul>
+                    <ul class="flex gap-x-2 absolute bottom-[1vw] w-full justify-center">
+                         <template x-for="(image, index) in images">
+                              <li x-on:click="slide = index+1" x-bind:class="index+1 == slide ? 'scale-x-150 bg-white' : ''" class="cursor-pointer px-2 h-[2vw] w-[2vw] border border-white transition duration-700"></li>
+                         </template>
+                    </ul>
+                    
+               </div>
+          </section>
+     </main>
+</body>
+</html>

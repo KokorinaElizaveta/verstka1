@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297" version="1.1" id="svg1" inkscape:version="1.4.3 (0d15f75, 2025-12-25)" sodipodi:docname="рисунок-2.svg" style="background: transparent;">
+  <sodipodi:namedview id="namedview1" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:document-units="mm" inkscape:zoom="0.7349537" inkscape:cx="396.62362" inkscape:cy="560.57953" inkscape:window-width="1168" inkscape:window-height="1018" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="0" inkscape:current-layer="layer1"/>
+  <defs id="defs1"/>
+  <g inkscape:label="Слой 1" inkscape:groupmode="layer" id="layer1">
+    <ellipse style="opacity:0.992322;fill:#ffff00;stroke-width:0.264583" id="path1" ry="9.54" rx="10.62" cy="160.73999" cx="58.859997"/>
+    <ellipse style="opacity:0.992322;fill:#ffff00;stroke-width:0.264583" id="ellipse1" ry="9.54" rx="10.62" cy="160.37999" cx="146.34"/>
+    <rect style="opacity:0.992322;fill:#ffff00;stroke-width:0.264583" id="rect2" width="91.440002" height="7.9200001" x="56.52" y="146.52" ry="1.2206341"/>
+    <rect style="opacity:0.992322;fill:#ffff00;stroke-width:0.304387" id="rect3" width="7.406384" height="81.498047" x="-4.5083852" y="80.314507" ry="1.334934" transform="matrix(0.95406973,-0.29958463,0.37805116,0.9257847,0,0)"/>
+    <rect style="opacity:0.992322;fill:#ffff00;stroke-width:0.264583" id="rect4" width="18.719999" height="5.4000001" x="15.119997" y="73.079994" ry="1.2380294"/>
+    <path id="path4" style="opacity:0.992322;fill:#ffff00;stroke-width:0.470085" inkscape:transform-center-x="0.93143326" inkscape:transform-center-y="-4.5908023" d="M 138.85662,140.07979 59.832476,141.86041 34.029143,90.443763 97.43598,88.802076 161.8929,87.562613 Z" sodipodi:nodetypes="cccccc"/>
+  </g>
+</svg>

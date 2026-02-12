@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297" version="1.1" id="svg1" inkscape:version="1.4.3 (fcd0343856, 2026-01-01)" sodipodi:docname="lupa.svg" style="background: transparent;">
+  <sodipodi:namedview id="namedview1" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:document-units="mm" inkscape:zoom="1.0387346" inkscape:cx="397.11781" inkscape:cy="561.25984" inkscape:window-width="2560" inkscape:window-height="1368" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="1" inkscape:current-layer="layer1"/>
+  <defs id="defs1"/>
+  <g inkscape:label="Layer 1" inkscape:groupmode="layer" id="layer1">
+    <ellipse style="fill:#ffff00;fill-rule:evenodd;stroke-width:0.264583" id="path2" cx="93.60849" cy="94.882072" rx="13.627358" ry="13.117924"/>
+    <path id="path4" style="fill:#ffffff;fill-rule:evenodd;stroke-width:0.264583" d="m 93.735928,85.075427 a 10.188679,9.679245 0 0 0 -10.188525,9.679513 10.188679,9.679245 0 0 0 10.188525,9.679 10.188679,9.679245 0 0 0 10.188522,-9.679 10.188679,9.679245 0 0 0 -10.188522,-9.679513 z"/>
+    <rect style="fill:#ffff00;fill-rule:evenodd;stroke-width:0.421196" id="rect4" width="3.437561" height="18.654001" x="-52.118912" y="-157.65208" transform="matrix(-0.8988277,0.43830214,-0.3873769,-0.92192144,0,0)" inkscape:transform-center-x="7.7940669" inkscape:transform-center-y="10.693568"/>
+  </g>
+</svg>
